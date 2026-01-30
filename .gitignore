@@ -1,0 +1,11 @@
+# Ignorar archivos temporales de Python y Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ignorar archivos de configuración de sistema
+.DS_Store
+Thumbs.db
+
+# (Opcional) Si tienes archivos Excel GIGANTES (+100MB) que no sean esenciales, pon su carpeta aquí:
+# datos/raw/
